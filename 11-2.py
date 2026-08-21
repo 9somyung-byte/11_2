@@ -422,5 +422,5 @@ HTML_TEMPLATE = """
 """
 
 if __name__ == '__main__':
-    # 5000번 포트로 모든 네트워크에 웹 서버 오픈
-    app.run(host='0.0.0.0', port=5000, debug=True)
+    # Streamlit Cloud 환경 내 리로더/스레드 충돌을 방지하도록 설정 조정
+    app.run(host='0.0.0.0', port=5000, debug=False, use_reloader=False)
